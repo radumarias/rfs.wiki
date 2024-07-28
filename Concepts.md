@@ -9,7 +9,9 @@ https://suman-cshil.medium.com/paxos-continued-basic-paxos-ce723cf0f970
 https://suman-cshil.medium.com/observability-is-an-afterthought-it-should-not-be-45d2e5824250
 https://medium.com/@patrickkoss/dont-build-a-distributed-system-if-you-don-t-understand-these-issues-2ae5d60bdad7
 https://github.com/spacedriveapp/spacedrive#what-is-a-vdfs
+
 quic have UDP flow control
+
 UDP DCCP(Datagram Congestion Control Protocol). The RFC 6773
 https://crates.io/crates/dccp
 checksum for each chunk 
