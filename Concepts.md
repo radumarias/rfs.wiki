@@ -1,3 +1,5 @@
+# Concepts
+
 https://blog.bytebytego.com/p/design-a-s3-like-storage-system
 https://www.cncf.io/blog/2019/11/04/building-a-large-scale-distributed-storage-system-based-on-raft/
 https://github.com/CodisLabs/codis
