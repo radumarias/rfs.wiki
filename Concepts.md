@@ -10,15 +10,11 @@ https://suman-cshil.medium.com/paxos-introduction-74d074166fc4
 https://suman-cshil.medium.com/paxos-continued-basic-paxos-ce723cf0f970
 https://suman-cshil.medium.com/observability-is-an-afterthought-it-should-not-be-45d2e5824250
 https://medium.com/@patrickkoss/dont-build-a-distributed-system-if-you-don-t-understand-these-issues-2ae5d60bdad7
-https://github.com/spacedriveapp/spacedrive#what-is-a-vdfs
-
-quic have UDP flow control
-
-UDP DCCP(Datagram Congestion Control Protocol). The RFC 6773
-https://crates.io/crates/dccp
-
-checksum for each chunk
-
+https://github.com/spacedriveapp/spacedrive#what-is-a-vdfs  
+quic have UDP flow control  
+UDP DCCP(Datagram Congestion Control Protocol). The RFC 6773  
+https://crates.io/crates/dccp  
+checksum for each chunk  
 https://github.com/tikv/raft-rs
 https://en.m.wikipedia.org/wiki/Clustered_file_system#Distributed_file_systems
 https://github.com/cholcombe973/rusix/
@@ -53,7 +49,7 @@ https://github.com/tikv/raft-rs
 
 # File sharding
 
-Each file will be split in chunks (shards) and we will distribute those chunks on multiple nodes and also replicate them.
+Each file is split in chunks (shards) and we will distribute those chunks on multiple nodes and also replicate them.
 
 In terms of how we decide on which node the chunk goes initially I was thinking to use smth like chunk_index % num_nodes, but this adds a problem when we add/remove nodes, as we would need to rebalance the cluster by moving shards around.
 
