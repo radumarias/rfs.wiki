@@ -62,9 +62,9 @@ rand crate also has smth for this https://docs.rs/rand/latest/rand/distributions
 
 ### Consistent hashing
 
+https://en.wikipedia.org/wiki/Consistent_hashing  
 https://dgryski.medium.com/consistent-hashing-algorithmic-tradeoffs-ef6b8e2fcae8  
-https://www.youtube.com/watch?v=UF9Iqmg94tk  
-https://en.wikipedia.org/wiki/Consistent_hashing
+https://www.youtube.com/watch?v=UF9Iqmg94tk
 
 # Metadata DB
 
