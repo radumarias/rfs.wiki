@@ -66,29 +66,29 @@ rand crate also has smth for this https://docs.rs/rand/latest/rand/distributions
 
 ### Consistent hashing
 
-https://dgryski.medium.com/consistent-hashing-algorithmic-tradeoffs-ef6b8e2fcae8
-https://www.youtube.com/watch?v=UF9Iqmg94tk
+https://dgryski.medium.com/consistent-hashing-algorithmic-tradeoffs-ef6b8e2fcae8  
+https://www.youtube.com/watch?v=UF9Iqmg94tk  
 https://en.wikipedia.org/wiki/Consistent_hashing
 
 # Metadata DB
 
 ## Distributed DB
 
-https://surrealdb.com/features Distributed (TiKV)
-https://github.com/tikv/raft-rs
+https://surrealdb.com/features Distributed (TiKV)  
+https://github.com/tikv/raft-rs  
 https://ditto.live/
 
 # File sync
 
 ## Decentralized BitTorrent: BitTorrent filesystem
 
-https://www.bittorrent.com/token/btt
+https://www.bittorrent.com/token/btt  
 BTFS is a decentralized file storage system supported by millions of BitTorrent user nodes.* By running on the blockchain, which has a Delegated proof of Stake method of processing blockchain transactions, BTFS addresses these limitations.
 
-https://en.m.wikipedia.org/wiki/Bencode
+https://en.m.wikipedia.org/wiki/Bencode  
 Bencode (pronounced like Bee-encode) is the encoding used by the peer-to-peer file sharing system BitTorrent for storing and transmitting loosely structured data.
 
-https://www.bittorrent.org/beps/bep_0003.html#trackers
+https://www.bittorrent.org/beps/bep_0003.html#trackers  
 https://chatgpt.com/share/e8b32340-1eb7-4865-8ae7-b14a1977e56c
 
 ## Raft filesystem
