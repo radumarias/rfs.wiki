@@ -9,3 +9,5 @@
 - WAL strategy is used to commit files to all of our replicas and update tikv with the data node handle
 - Coordinator/Data nodes communication is done over a channel we can try out Kafka or maybe with gRPC to make sure that a data nodes contains a shard or to distribute a shard over the data nodes when a client uploads a file
 - Client is then given a list of data nodes to access the shards in parallel and assemble the file
+
+https://docs.rs/raft/latest/raft/
