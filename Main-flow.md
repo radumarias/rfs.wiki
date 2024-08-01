@@ -1,0 +1,9 @@
+- Coordonator nodes (Master nodes) with many Data nides. We can use Raft for coordinator nodes
+- Coordonator node is served over http and queried by the clients using JSON to write and read files (or gRPC)
+- File is split in shards and kept on data node distributed and replicated
+- First clients will communicate with coordinator node to setup operations and metadata then the actual file content access will be made with data nodes
+- Coordonator node communicate with tikv cluster to get/put metadata about the file
+- Metadata contains information about the files where key is piece hash and value is a chunks server of that file
+- WAL strategy is used to commit files to all of our replicas and update tikv with the chunk server handle
+- Coordonator/Data nodes communication is done over a channel we can try out Kafka maybe with grpc to make sure that a data nodes contains a shard or to distribute a shard over the data nodes when a client uploads a file
+- Client is then given a list of data servers to download the shards in parallel and assemble the file
