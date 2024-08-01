@@ -1,0 +1,9 @@
+We need some kind of distributed health check to determine when nodes goes down and execute several actions like copy shards to other nodes to keep the replica count.
+
+https://crates.io/crates/gossip
+https://highscalability.com/using-gossip-protocols-for-failure-detection-monitoring-mess/
+https://www.youtube.com/watch?v=MnYlwjuGcg8&list=PLOE1GTZ5ouRPbpTnrZ3Wqjamfwn_Q5Y9A&index=7
+https://wiki.polkadot.network/docs/maintain-guides-how-to-monitor-your-node
+
+Phi Accrual failure detector
+https://edward-huang.com/distributed-system/2022/03/17/how-to-detect-a-dead-node-in-a-distributed-system/
