@@ -2,6 +2,6 @@
 
 ## distributed db
 
-https://surrealdb.com/features Distributed (TiKV)
-https://github.com/tikv/raft-rs
-https://ditto.live/
+- https://surrealdb.com/features Distributed (TiKV)
+- https://github.com/tikv/raft-rs
+- https://ditto.live/
