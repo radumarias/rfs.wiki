@@ -1,0 +1,1 @@
+The clients will communicate with data nodes with HTTP and upload/download files using `Content-Range` header. Alternatively we could offer accessing files with a BitTorrent client.
