@@ -1,3 +1,5 @@
+https://en.wikipedia.org/wiki/CAP_theorem
+
 We need some kind of distributed health check to determine when nodes goes down and execute several actions like copy shards to other nodes to keep the replica count.
 
 https://crates.io/crates/gossip
