@@ -2,7 +2,8 @@
 - Coordonator node is served over http and queried by the clients using JSON to write and read files (or gRPC)
 - File is split in shards and kept on data node distributed and replicated
 - First clients will communicate with coordinator node to setup operations and metadata then the actual file content access will be made with data nodes
-- After a shard is uploaded to data nodes user will use DHT (maintained by all data nodes) and BitTorrent between data nodes to replicate the shard to multiple nodes. This doesn't require coordinator node
+- Data nodes acts also like an interface for DHT queries accessing the actual data from tikv
+- After a shard is uploaded to data nodes they will use DHT and BitTorrent between them to replicate the shard to multiple nodes. This doesn't require coordinator node
 - Coordonator node communicate with tikv cluster to get/put metadata about the file
 - Metadata contains information about the files where key is piece hash and value is a chunks server of that file
 - WAL strategy is used to commit files to all of our replicas and update tikv with the chunk server handle
