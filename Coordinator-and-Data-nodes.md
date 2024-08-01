@@ -1,5 +1,5 @@
 - Coordonator nodes with many Data nodes. We can use Raft for coordinator nodes
-- Coordonator node is served over http and queried by the clients using JSON to write and read files (or gRPC)
+- Coordonator node is served over http (axum) and queried by the clients using JSON to write and read files (or gRPC with tokio)
 - File is split in shards and kept on data node distributed and replicated
 - First clients will communicate with coordinator node to setup operations and metadata then the actual file content access will be made with data nodes
 - Data nodes acts also like an interface for DHT queries accessing the actual data from tikv
