@@ -1,1 +1,2 @@
-The clients will communicate with data nodes with HTTP and upload/download files using `Content-Range` header. Alternatively we could offer accessing files with a BitTorrent client.
+The clients will communicate with data nodes with HTTP and upload/download files using `Content-Range` header. Alternatively we could offer accessing files with a BitTorrent client.  
+We could also offer `SFTP` and `FTPS` as that will also access the file in parallel with resumable transfer.
