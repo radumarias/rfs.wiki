@@ -11,3 +11,5 @@
 - Client is then given a list of data nodes to access the shards in parallel and assemble the file
 
 https://docs.rs/raft/latest/raft/
+
+From https://en.wikipedia.org/wiki/CAP_theorem I think we should target [Consistency](https://en.wikipedia.org/wiki/Consistency_model) and [Availability](https://en.wikipedia.org/wiki/Availability).
