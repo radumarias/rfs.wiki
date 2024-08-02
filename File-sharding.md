@@ -1,5 +1,3 @@
-# File sharding
-
 Each file will be split in chunks (shards) of 65MB and we will distribute those shards on multiple nodes and also replicate them.
 
 ## mod-N hashing
