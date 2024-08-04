@@ -1,3 +1,5 @@
+[Types of failures](https://github.com/radumarias/rfs/wiki/Types-of-failures).
+
 From https://en.wikipedia.org/wiki/CAP_theorem I think we should target [Consistency](https://en.wikipedia.org/wiki/Consistency_model) and [Availability](https://en.wikipedia.org/wiki/Availability). `Availability` is also affected by `Network partition` so in that case we will choose Consistence.
 
 We need some kind of distributed health check to determine when nodes goes down and execute several actions like copy shards to other nodes to keep the replica count.
