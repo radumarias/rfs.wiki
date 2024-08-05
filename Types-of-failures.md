@@ -104,4 +104,4 @@ Below is how we can make failure tolerant systems:
     - Monitoring the system to detect failures as soon as they occur.
     - Enables prompt response and recovery actions to minimize downtime and data loss.
 
-Can read [more](https://www.geeksforgeeks.org/failure-models-in-distributed-system/).
+You can read [more](https://www.geeksforgeeks.org/failure-models-in-distributed-system/).
