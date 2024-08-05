@@ -17,6 +17,6 @@ https://dgryski.medium.com/consistent-hashing-algorithmic-tradeoffs-ef6b8e2fcae8
 https://www.youtube.com/watch?v=UF9Iqmg94tk
 https://en.wikipedia.org/wiki/Consistent_hashing
 
-# Range sharding
+# Shard keys
 
-https://www.mongodb.com/docs/manual/core/sharding-choose-a-shard-key/#std-label-shard-key-monotonic
+https://www.mongodb.com/docs/manual/core/sharding-shard-key
