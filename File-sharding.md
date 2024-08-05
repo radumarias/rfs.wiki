@@ -21,6 +21,6 @@ https://en.wikipedia.org/wiki/Consistent_hashing
 
 https://www.mongodb.com/docs/manual/core/sharding-shard-key
 
-# Powerful hash function
+# A powerful hash function
 
 [BLAKE3](https://en.wikipedia.org/wiki/BLAKE_(hash_function))
