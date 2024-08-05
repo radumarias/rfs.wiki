@@ -1,6 +1,6 @@
 # Metadata DB
 
-## distributed db
+## Distributed db
 
 - https://surrealdb.com/features Distributed (TiKV)
 - https://github.com/tikv/raft-rs
