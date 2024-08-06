@@ -13,3 +13,7 @@ https://wiki.polkadot.network/docs/maintain-guides-how-to-monitor-your-node
 
 Phi Accrual failure detector
 https://edward-huang.com/distributed-system/2022/03/17/how-to-detect-a-dead-node-in-a-distributed-system/
+
+# Data corruption on disk
+
+https://github.com/radumarias/rfs/wiki/Error%E2%80%90correcting-codes
