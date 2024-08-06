@@ -7,6 +7,7 @@ https://inria.hal.science/hal-03278658/document
 - https://www.youtube.com/watch?v=vBU70EjwGfw
 - https://www.bartoszsypytkowski.com/the-state-of-a-state-based-crdts/
 - https://jakelazaroff.com/words/an-interactive-intro-to-crdts/
+- https://crdt.tech/
 - https://github.com/znx3p0/canary
 - https://github.com/juicedata/juicefs
 - https://wiki.iota.org/
