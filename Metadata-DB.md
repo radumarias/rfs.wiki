@@ -1,6 +1,6 @@
 # Metadata DB
 
-We should create an abstract layer and have implementations for:
+We should create an abstraction layer and have implementations for:
 - tikv
 - redis
 - postgresql
