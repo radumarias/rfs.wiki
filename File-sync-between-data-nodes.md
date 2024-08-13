@@ -8,4 +8,6 @@ To optimize transfer we can implement the transport layer on BitTorrent client u
 
 Take advantage of `QUIC` and `zero-copy` with `sendfile()`.
 
+- https://lib.rs/crates/rqbit
+
 https://github.com/radumarias/rfs/issues/39
