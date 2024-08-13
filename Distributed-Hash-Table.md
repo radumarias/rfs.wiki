@@ -8,3 +8,5 @@ maybe this is better https://en.m.wikipedia.org/wiki/Peer_exchange
 https://chatgpt.com/share/e8b32340-1eb7-4865-8ae7-b14a1977e56c
 
 https://codethechange.stanford.edu/guides/guide_kademlia.html
+
+Would help to cache the results to Redis.
