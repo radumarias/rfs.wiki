@@ -1,0 +1,2 @@
+- https://utcc.utoronto.ca/~cks/space/blog/solaris/ZFSZILSafeDirectWrites
+- https://en.wikipedia.org/wiki/ZFS
