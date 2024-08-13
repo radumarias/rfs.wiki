@@ -1,0 +1,1 @@
+This is to have ability to access the previous versions of the files. Maybe we can use [Git-LFS](https://git-lfs.com) or something similar. The snapshots we should also replicate and use error correction codes for checking integrity in time and restoring.
