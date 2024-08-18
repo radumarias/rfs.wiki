@@ -24,3 +24,4 @@ Take advantage of `zero-copy` with `sendfile()`.
 - https://en.m.wikipedia.org/wiki/Express_Data_Path
 - https://docs.rs/rxdp/latest/rxdp/
 - https://github.com/quinn-rs/quinn/issues/1452
+- https://github.com/quinn-rs/quinn/issues/915
