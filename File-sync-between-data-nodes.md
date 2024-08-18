@@ -18,3 +18,5 @@ Take advantage of `QUIC` and `zero-copy` with `sendfile()`.
 Instead if implementing our transport layer with QUIC for a BitTorrent client we can use the above as it comes with QUIC, support for DHT and download from multiple sources
 
 https://github.com/libp2p/rust-libp2p
+
+Take advantage of `zero-copy` with `sendfile()`.
