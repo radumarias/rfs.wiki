@@ -1,4 +1,4 @@
-We need a way to keep permissions on files and ACLs.
+We need a way to keep `permissions` on files and `ACLs`.
 
 We could use [RichACLs](https://en.wikipedia.org/wiki/Richacls) at the file level.
 
