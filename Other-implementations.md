@@ -1,1 +1,2 @@
-https://github.com/juicedata/juicefs?tab=readme-ov-file
+- https://github.com/juicedata/juicefs?tab=readme-ov-file
+- https://blog.sylver.dev/build-your-own-sqlite-part-2-scanning-large-tables
