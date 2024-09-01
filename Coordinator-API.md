@@ -1,1 +1,1 @@
-We will expose `gRPC` service and have a client that communicates with it. It's more performant than HTTTP as that has an overhead.
+We will expose a `gRPC` service and have a client that communicates with it. It's more performant than `REST API` over `HTTTP` as this has the overhead of `HTTP` and `JSON`.
