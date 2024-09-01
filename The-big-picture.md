@@ -1,11 +1,21 @@
 This is the high level of the implementation. This needs to be broken in smaller tasks each documented in wiki.
 
-# File sync
+# Coordinator nodes
+- We will have a cluster of coordinator nodes in Raft or if we don't want the penalty of a single master at a time we might explore `CRDTs` 
+built with [datacake](https://github.com/lnx-search/datacake), [crdts](https://docs.rs/crdts/latest/crdts/) and `Redis` `Sets` to enforce constraints like uniqueness of filenames in same folder or distributed Bloom Filter.
+- These will handle operations on metadata and will then forward the user to data nodes for actual file content.
+- https://github.com/radumarias/rfs/wiki/Coordinator-nodes-cluster
+- https://github.com/radumarias/rfs/wiki/Coordinator-and-Data-nodes
+- https://github.com/radumarias/rfs/wiki/Communication-between-Coordinator-and-Data-nodes
+- https://github.com/radumarias/rfs/wiki/Coordinator-API
 
-- How about having **BitTorrent** with transport layer over **QUIC** and using **zero-copy**, the speeds would be incredible I would imagine. This combination would be perfect to replicate shards over nodes, and as one node could read from several ones, **BitTorrent** protocol makes sense. I didn't found something like this implemented in Rust so it's a good starting project
-- I find **deduplication** very interesting and practical, heard about it in context of **borgbackup** (which I actively use to backup my files), which does inter-files deduplication. Given our service would store many files deduplication could have a major impact. Or course it would reduce the speed but it could be optional. Maybe an interesting idea would be to deduplicate only files which are rarely used, or some of the replicas only
-- **Compression** is also useful. **LZ4** I see it's very used nowadays and it's quite fast with reasonable compression ratio. Alternatives are **xz**, **LZMA**, **7z**, **lzo** (it's very fast from what I read). A [benchmark](https://mattmahoney.net/dc/text.html)
-- I imagine some would want the content to be **encrypted**. For that I'm thinking to bring the first project I talked about, **rencfs**, which could be a good fit for this, and would benefit from the needed enhancements
+# Data nodes
+
+- These will handle the actual file content, sharing and replication.
+- After client defines the metadata it will be forwarded to these nodes to work with the actual file content.
+- https://github.com/radumarias/rfs/wiki/Coordinator-and-Data-nodes
+- https://github.com/radumarias/rfs/wiki/Communication-between-Coordinator-and-Data-nodes
+- https://github.com/radumarias/rfs/wiki/Data-node-API
 
 # Communication between nodes
 
@@ -13,6 +23,8 @@ This is the high level of the implementation. This needs to be broken in smaller
 - Then there's **Apache Arrow** format and **Flight** which communicates over **gRPC**. One advantage is it eliminates serialization, basically it sends over the wire the internal representation from memory and reads directly from that, seems like interesting to use
 - Extending from above it would be interesting to have **Arrow Flight** with **RDMA**, they have a feature request for this but it's still in progress. In the meantime I can start using Apache Arrow Flight over gRPC
 - I imagine services could also communicate over **Kafka**, **Pulsar**, **RabbitMQ** or any other **Pub/Sub** systems. At least messages intended for all nodes could be transmitted like that. Then for direct messages between nodes (I imagine some file sync state messages) we can use gRPC
+- https://github.com/radumarias/rfs/wiki/Communication-between-Coordinator-and-Data-nodes
+- https://github.com/radumarias/rfs/wiki/Coordinator-and-Data-nodes
 
 # Storing metadata
 
@@ -20,6 +32,18 @@ There is the synchronized DB that keeps metadata which masters need to share.
 - **SurrealDB** seems very interesting, they have multi model, based on your use case they use different solution underneath and they have distributed one, they use **tikv**, **key-value pair**, good enough for me. Other solution are **CockroachDB** it has strong consistency: uses the **Raft** consensus algorithm to ensure strong consistency, even **Apache Cassandra** but maybe it's too big for my needs. In the end the content size of the files would way exceed the metadata
 - **ZooKeeper** is a good distributed solution for **services discovery** and **configuration management**. There are better ones now like **ClickHouse Keeper**, **kRaft** which is used in **Kafka**, I assume I could use that one too. And there is **etcd**, which is used in **Kubernates**. I have what to pick from
 - I imagine it would work in a **multi-master** configuration. In this case when something changes they will all need to consent before committing the change. This would add latency so I've read about **CRDTs** (Conflict-free replicated data type) and **Eventual Consistency** which sounds just like what I need. There are crates in Rust for these, so I'm covered. Just need to see how DB and configuration management supports this (CockroachDB uses Raft which seems it does), if not I will go with what thay have. Even if there's a little more latency, at least the file metadata is safe
+- https://github.com/radumarias/rfs/wiki/Metadata-DB
+
+# File sync
+
+- We could have **BitTorrent** with transport layer over **QUIC** and using **zero-copy**, the speeds would be incredible I would imagine. This combination would be perfect to replicate shards over nodes, and as one node could read from several ones, **BitTorrent** protocol makes sense. I didn't found something like this implemented in Rust so it's a good starting project
+- I find **deduplication** very interesting and practical, heard about it in context of **borgbackup** (which I actively use to backup my files), which does inter-files deduplication. Given our service would store many files deduplication could have a major impact. Or course it would reduce the speed but it could be optional. Maybe an interesting idea would be to deduplicate only files which are rarely used, or some of the replicas only
+- **Compression** is also useful. **LZ4** I see it's very used nowadays and it's quite fast with reasonable compression ratio. Alternatives are **xz**, **LZMA**, **7z**, **lzo** (it's very fast from what I read). A [benchmark](https://mattmahoney.net/dc/text.html)
+- I imagine some would want the content to be **encrypted**. For that I'm thinking to bring the first project I talked about, **rencfs**, which could be a good fit for this, and would benefit from the needed enhancements
+- https://github.com/radumarias/rfs/wiki/File-sync-between-data-nodes
+- https://github.com/radumarias/rfs/wiki/File-sharding
+- https://github.com/radumarias/rfs/wiki/File-upload-and-changes
+- https://github.com/radumarias/rfs/wiki/Sync-file-changes
 
 # Observability
 
