@@ -2,20 +2,17 @@ This is the high level of the implementation. This needs to be broken in smaller
 
 # File sync
 
-- An idea stroke me, how about having **BitTorrent** with transport layer over **QUIC** and using **zero-copy**, the speeds would be incredible I would imagine. This combination would be perfect to replicate shards over nodes, and as one node could read from several ones, **BitTorrent** protocol makes sense. I didn't found something like this implemented in Rust so it's a good starting project
+- How about having **BitTorrent** with transport layer over **QUIC** and using **zero-copy**, the speeds would be incredible I would imagine. This combination would be perfect to replicate shards over nodes, and as one node could read from several ones, **BitTorrent** protocol makes sense. I didn't found something like this implemented in Rust so it's a good starting project
 - I find **deduplication** very interesting and practical, heard about it in context of **borgbackup** (which I actively use to backup my files), which does inter-files deduplication. Given our service would store many files deduplication could have a major impact. Or course it would reduce the speed but it could be optional. Maybe an interesting idea would be to deduplicate only files which are rarely used, or some of the replicas only
 - **Compression** is also useful. **LZ4** I see it's very used nowadays and it's quite fast with reasonable compression ratio. Alternatives are **xz**, **LZMA**, **7z**, **lzo** (it's very fast from what I read). A [benchmark](https://mattmahoney.net/dc/text.html)
 - I imagine some would want the content to be **encrypted**. For that I'm thinking to bring the first project I talked about, **rencfs**, which could be a good fit for this, and would benefit from the needed enhancements
 
 # Communication between nodes
 
-Ok, I've got the file sync part handled, now for communication between nodes.
 - I know **gRPC** is good for inter services (nodes) communication. **Protobufs** is interesting, I've just used it to generate models from **.proto** files in Java for Android and Objective-C for iOS. But it's a very good protocol for serialization and communication
 - Then there's **Apache Arrow** format and **Flight** which communicates over **gRPC**. One advantage is it eliminates serialization, basically it sends over the wire the internal representation from memory and reads directly from that, seems like interesting to use
 - Extending from above it would be interesting to have **Arrow Flight** with **RDMA**, they have a feature request for this but it's still in progress. In the meantime I can start using Apache Arrow Flight over gRPC
 - I imagine services could also communicate over **Kafka**, **Pulsar**, **RabbitMQ** or any other **Pub/Sub** systems. At least messages intended for all nodes could be transmitted like that. Then for direct messages between nodes (I imagine some file sync state messages) we can use gRPC
-
-Nodes communication, checked.
 
 # Storing metadata
 
