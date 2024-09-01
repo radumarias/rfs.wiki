@@ -1,0 +1,15 @@
+- Highly availability
+- High throughput with large and many files
+- If possible master-less cluster
+- Efficient communication between nodes and with clients using recent tech and hardware optimizations like `RDMA`, `SIMD`, `QUIC`, `Apache Arrow`, `Kafka`, `Pulsar`
+- Efficient file transfer and sync using recent tech and hardware optimizations like `zero-copy`, `BitTorrent`, `DHT`, `QUIC`, `zero-copy`
+- Efficient distributed metadata storage
+- Replication
+- Encryption, deduplication, Encryption
+- `ACL`, `authentication`, `authorization`
+- History/versioning
+- High performance using `Rust` and modern stack
+- Vast collection of clients and libs
+- Expose with `FUSE` and `NFS`
+- Possibility of global distribution
+- Great observability and tools
