@@ -1,4 +1,4 @@
-This is the high level of the implementation. This needs to be broken in smaller tasks each documents in wiki.
+This is the high level of the implementation. This needs to be broken in smaller tasks each documented in wiki.
 
 # File sync
 
@@ -75,3 +75,8 @@ Metrics           | Prometheus and Grafana Mimir
 Tracing           | Prometheus and Grafana Tempo
 Logs              | Grafana Loki
 ```
+
+# Docs
+
+- https://news.ycombinator.com/item?id=23967016
+- https://lwn.net/Articles/978738/
