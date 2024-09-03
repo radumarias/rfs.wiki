@@ -21,3 +21,4 @@ If we don't want the penalty of a single master at a time we might explore `CRDT
 
 - https://github.com/lnx-search/datacake
 - https://docs.rs/crdts/latest/crdts/
+- https://github.com/patreu22/react-crdt
