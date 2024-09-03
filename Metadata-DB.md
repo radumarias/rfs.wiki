@@ -15,4 +15,4 @@ We should create an abstraction layer and have implementations for:
 
 ## Masterless cluster
 
-- https://riak.com/index.html it's using `CRDTs`
+- https://riak.com/index.html it's using `CRDTs`. Unfortunately is not in Rust, but maybe we could create something similar using CRDTs in Rust
