@@ -1,5 +1,5 @@
 - Highly availability
-- High `throughput` with large and many files and high number of clients at the same time
+- High `throughput` with large and many files and large number of clients at the same time
 - If possible `master-less` cluster
 - Efficient communication between nodes and with clients using recent tech and `hardware optimizations` like `RDMA`, `SIMD`, `QUIC`, `Apache Arrow`, `Kafka`, `Pulsar`
 - Efficient `file transfer` and `sync` using recent tech and hardware optimizations like `zero-copy`, `BitTorrent`, `DHT`, `QUIC`, `zero-copy`
