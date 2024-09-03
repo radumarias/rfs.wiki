@@ -2,7 +2,8 @@
 
 We will have a cluster of coordinator nodes in `Raft`.
 
-Main operations are to know what nodes are up so we can send those to clients so they will do load balancing or if we need to do it. We can keep a Set of up nodes, health check between all and modify that Set.
+Main functionality is to know which nodes are up so we can send those to clients so they will do load balancing or if we need to do it. Also we need that set to know to what nodes to distribute shards and from which we can sync, read and write data.  
+We can keep a Set of up nodes, health check between all and modify that Set.
 
 - https://crates.io/crates/ng-storage-rocksdb
 - https://docs.rs/datacake/latest/datacake/
