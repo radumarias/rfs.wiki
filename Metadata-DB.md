@@ -12,3 +12,7 @@ We should create an abstraction layer and have implementations for:
 - https://github.com/tikv
 - https://github.com/pingcap/tidb
 - https://ditto.live/
+
+## Master-less cluster
+
+- https://riak.com/index.html it's using `CRDTs`
