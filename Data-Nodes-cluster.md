@@ -18,7 +18,7 @@ https://inria.hal.science/hal-03278658/document
 - https://github.com/juicedata/juicefs
 - https://wiki.iota.org/
 
-# Master-less cluster
+# Masterless cluster
 
 If we don't want the penalty of a single master at a time we might explore `CRDTs` with `Redis Sets` to enforce constraints like uniqueness of filenames in same folder.
 
