@@ -26,3 +26,4 @@ We could keep a modifiable (add, remove) Set of active nodes, health check betwe
 - https://github.com/lnx-search/datacake
 - https://docs.rs/crdts/latest/crdts/
 - https://github.com/patreu22/react-crdt
+- https://github.com/automerge/automerge
