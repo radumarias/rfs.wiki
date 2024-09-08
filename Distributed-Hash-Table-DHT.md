@@ -12,4 +12,6 @@ https://codethechange.stanford.edu/guides/guide_kademlia.html
 - https://lib.rs/crates/mainline
 - https://lib.rs/crates/torrust-index
 
+Check if this is for DHT, it's interesting as it's UDP trcker https://lib.rs/crates/aquatic_udp_protocol
+
 Would help to cache the results to Redis.
