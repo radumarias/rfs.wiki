@@ -6,6 +6,9 @@ In order for coordinator to catch cases when a data node goes does down we keep 
 To optimize transfer we can implement the transport layer on `BitTorrent` client using `QUIC` and `zero-copy` https://chatgpt.com/share/42962c3a-992f-49d6-a774-478be7faff4a . This helps transferring the data from the disk directly to the network layer without involving the OS's buffer and minimizing CPU usage.
 
 - https://lib.rs/crates/rqbit
+- https://lib.rs/crates/rustybit
+- https://lib.rs/crates/transmission_rs
+- https://lib.rs/crates/xerus
 - https://docs.rs/zio-sendfile/latest/zio_sendfile/
 - https://crates.io/crates/quinn
 
