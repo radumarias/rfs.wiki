@@ -1,6 +1,6 @@
 DHT protocol https://www.bittorrent.org/beps/bep_0005.html
-https://docs.rs/kademlia-dht/latest/kademlia_dht/
-https://en.wikipedia.org/wiki/Kademlia
+- https://docs.rs/kademlia-dht/latest/kademlia_dht/
+- https://en.wikipedia.org/wiki/Kademlia
 
 - https://en.m.wikipedia.org/wiki/Mainline_DHT
 - https://www.youtube.com/watch?v=YFV908uoLPY
