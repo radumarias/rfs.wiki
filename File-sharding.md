@@ -29,3 +29,4 @@ https://www.mongodb.com/docs/manual/core/sharding-shard-key
 
 - https://dgryski.medium.com/consistent-hashing-algorithmic-tradeoffs-ef6b8e2fcae8
 - https://blog.techlanika.com/jump-consistent-hash-a-faster-leaner-approach-for-scaling-data-storage-3969a7dae3e4
+- https://arxiv.org/ftp/arxiv/papers/1406/1406.2294.pdf
