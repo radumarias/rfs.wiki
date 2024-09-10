@@ -24,6 +24,13 @@ If we don't want the penalty of a single master at a time we might explore `CRDT
 
 We could keep a modifiable (add, remove) Set or Map of nodes, health check between all and modify that structure and converge that.
 
+For example we can have a `Map` like
+- `key`: `node_key: String`, can be the node `IP`
+- `value`: `state: bool`
+
+We do healthcheck between all nodes and we send messages like `(node_key, state)`. We rely on the fact that after a node goes down it will take at least few minutes to be replaced. We will process those messages and set the `state` for each node and the structure will converge to same state.  
+This could differ in the case of temporarily network issues, for that when we receive a `state == false` we will check again the node real state to avoid cases where an initial node down message was sent which is now obsolete as the node might be up again.
+
 - https://github.com/lnx-search/datacake
 - https://docs.rs/crdts/latest/crdts/
 - https://github.com/patreu22/react-crdt
