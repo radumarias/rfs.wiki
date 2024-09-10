@@ -22,7 +22,7 @@ https://inria.hal.science/hal-03278658/document
 
 If we don't want the penalty of a single master at a time we might explore `CRDTs` with `Redis Sets` to enforce constraints like uniqueness of filenames in same folder.
 
-We could keep a modifiable (add, remove) Set of active nodes, health check between all and modify that Set and converge that.
+We could keep a modifiable (add, remove) Set or Map of nodes, health check between all and modify that structure and converge that.
 
 - https://github.com/lnx-search/datacake
 - https://docs.rs/crdts/latest/crdts/
