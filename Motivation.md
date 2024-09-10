@@ -7,7 +7,7 @@ Wanted to create a distributed filesystem with the following key features
 - `Masterless` cluster
 - Efficient communication between nodes and with clients using recent tech and `hardware optimizations` like `RDMA`, `SIMD`, `QUIC`, `Apache Arrow`, `Kafka`, `Pulsar`
 - Efficient `file transfer` and `sync` using recent tech and hardware optimizations like `zero-copy`, `BitTorrent`, `DHT`, `QUIC`
-- `Performance`: `caching` mechanisms provide increased performance with an advanced `memory-based` read cache
+- `Performance` with `caching` mechanisms provide increased performance with an advanced `memory-based` read cache
 - Efficient `distributed` metadata storage
 - `Replication`
 - `Encryption`, `deduplication`, `compression`
