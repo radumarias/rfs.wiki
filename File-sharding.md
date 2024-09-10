@@ -24,3 +24,8 @@ https://www.mongodb.com/docs/manual/core/sharding-shard-key
 # A powerful hash function
 
 [BLAKE3](https://en.wikipedia.org/wiki/BLAKE_(hash_function))
+
+# Alternatives
+
+- https://dgryski.medium.com/consistent-hashing-algorithmic-tradeoffs-ef6b8e2fcae8
+- https://blog.techlanika.com/jump-consistent-hash-a-faster-leaner-approach-for-scaling-data-storage-3969a7dae3e4
