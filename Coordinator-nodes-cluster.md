@@ -35,3 +35,7 @@ This could differ in the case of temporarily network issues, for that when we re
 - https://github.com/patreu22/react-crdt
 - https://github.com/automerge/automerge
 - https://riak.com/index.html
+
+# Load balancer
+
+Ideally client would interact with a load balancer cluster (again with master kr masterless) which will contain the sharding distribution logic and will serve the client requests by directly communicating with available nodes.
