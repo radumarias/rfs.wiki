@@ -23,4 +23,4 @@ Bao is an implementation of [BLAKE3](https://github.com/BLAKE3-team/BLAKE3) veri
 
 [CID (Content IDentifier) Specification](https://github.com/multiformats/cid)
 
-[Multihash(]https://multiformats.io/multihash/)
+[Multihash]https://multiformats.io/multihash/)
