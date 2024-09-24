@@ -20,3 +20,7 @@ Bao is an implementation of [BLAKE3](https://github.com/BLAKE3-team/BLAKE3) veri
 >
 > Will just find that everything before the insertion point is unchanged and everything behind the insertion point is "new"...
 > If you do care, blake3 or any fixed size chunk algorithm is not for you. You need something like rabin chunking. https://en.wikipedia.org/wiki/Rabin_fingerprint
+
+[CID (Content IDentifier) Specification](https://github.com/multiformats/cid)
+
+[Multihash(]https://multiformats.io/multihash/)
