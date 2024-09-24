@@ -4,3 +4,7 @@ we store that, and on another node if the chunks changes they recompute the `Mer
 
 Just need to be careful in append, we need to detect new branches and nodes, and on file shrink we need to detect removed nodes and branches.  
 There will be no inserts in the middle.
+
+# BLAKE3
+
+BLAKE3 is a hash function that has an internal implicit merkle tree, with a leaf size of 1024 bytes.
