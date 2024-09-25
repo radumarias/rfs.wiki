@@ -36,3 +36,9 @@ Take advantage of `zero-copy` with `sendfile()`.
 - https://docs.rs/rxdp/latest/rxdp/
 - https://github.com/quinn-rs/quinn/issues/1452
 - https://github.com/quinn-rs/quinn/issues/915
+
+# [iroh](https://www.iroh.computer/)
+
+[blobs](https://www.iroh.computer/docs/components/blobs)
+
+# [tailscale](https://tailscale.com/blog/new-internet)
