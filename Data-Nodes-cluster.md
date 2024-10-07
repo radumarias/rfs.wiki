@@ -40,3 +40,7 @@ This could differ in the case of temporarily network issues, for that when we re
 # Load balancer
 
 Ideally client would interact with a load balancer cluster (again with master kr masterless) which will contain the sharding distribution logic and will serve the client requests by directly communicating with available nodes.
+
+# Viewstamped Replication Revisited
+
+https://pmg.csail.mit.edu/papers/vr-revisited.pdf
