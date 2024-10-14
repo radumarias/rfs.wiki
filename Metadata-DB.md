@@ -4,7 +4,8 @@ We should create an abstraction layer and have implementations for:
 - tikv, tidb
 - redis
 - postgresql
-- mysql
+- MySQL
+- ScyllaDB
 
 ## Distributed db
 
@@ -12,7 +13,8 @@ We should create an abstraction layer and have implementations for:
 - https://github.com/tikv
 - https://github.com/pingcap/tidb
 - https://ditto.live/
+- https://www.scylladb.com/
 
 ## Masterless cluster
 
-- https://riak.com/index.html it's using `CRDTs`. Unfortunately is not in Rust, but maybe we could create something similar using CRDTs in Rust
+- https://riak.com/index.html It's using `CRDTs`. Unfortunately, it is not in Rust, but maybe we could create something similar using CRDTs in Rust
