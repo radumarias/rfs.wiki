@@ -14,6 +14,7 @@ To optimize transfer we can implement the transport layer on `BitTorrent` client
 
 Take advantage of `QUIC` and `zero-copy` with `sendfile()`.
 
+- https://yusufonlinux.blogspot.com/2010/11/data-link-access-and-zero-copy.html?m=1
 - https://lwn.net/Articles/655299/
 - https://lib.rs/crates/rqbit
 - https://crates.io/crates/quinn
