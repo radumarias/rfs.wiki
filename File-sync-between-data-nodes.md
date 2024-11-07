@@ -12,7 +12,7 @@ To optimize transfer we can implement the transport layer on `BitTorrent` client
 - https://docs.rs/zio-sendfile/latest/zio_sendfile/
 - https://crates.io/crates/quinn
 
-Take advantage of `QUIC` and `zero-copy` with `sendfile()`.
+# Take advantage of `QUIC` and `zero-copy` with `sendfile()`.
 
 - https://yusufonlinux.blogspot.com/2010/11/data-link-access-and-zero-copy.html?m=1
 - https://lwn.net/Articles/655299/
