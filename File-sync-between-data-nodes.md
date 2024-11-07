@@ -41,6 +41,11 @@ Take advantage of `zero-copy` with `sendfile()`.
 
 # [iroh](https://www.iroh.computer/)
 
+This is the crate for composing protocols. It will change a bit, but not much, until 1.0. It is a very thin layer above iroh-net for when you want composable protocols.  
+https://docs.rs/iroh-router/0.28.0/iroh_router/
+
+https://docs.rs/iroh-router/0.28.0/iroh_router/trait.ProtocolHandler.html is the trait you need to impl for a custom protocol.
+
 [blobs](https://www.iroh.computer/docs/components/blobs)
 
 # [tailscale](https://tailscale.com/blog/new-internet)
