@@ -10,6 +10,7 @@ https://chatgpt.com/share/e8b32340-1eb7-4865-8ae7-b14a1977e56c
 
 https://codethechange.stanford.edu/guides/guide_kademlia.html
 
+- https://crates.io/crates/librqbit-dht
 - https://lib.rs/crates/mainline
 - https://lib.rs/crates/torrust-index
 
