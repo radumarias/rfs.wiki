@@ -11,7 +11,7 @@ To optimize transfer we can implement the transport layer on `BitTorrent` client
 - https://lib.rs/crates/rqbit
 - https://crates.io/crates/quinn
 
-Check if this is for DHT, it's interesting as it's UDP trcker https://lib.rs/crates/aquatic_udp_protocol
+Check if this is for DHT, it's interesting as it's UDP tracker https://lib.rs/crates/aquatic_udp_protocol
 
 # Implementing a BitTorrent in Rust
 
