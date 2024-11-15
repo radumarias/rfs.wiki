@@ -17,10 +17,3 @@ Check if this is for DHT, it's interesting as it's UDP tracker https://lib.rs/cr
 
 https://www.youtube.com/watch?v=r0srf3kfZbs
 https://www.youtube.com/watch?v=jf_ddGnum_4
-
-# Take advantage of `zero-copy` with `sendfile()`.
-
-- https://en.m.wikipedia.org/wiki/Express_Data_Path
-- https://docs.rs/rxdp/latest/rxdp/
-- https://github.com/quinn-rs/quinn/issues/1452
-- https://github.com/quinn-rs/quinn/issues/915
