@@ -1,4 +1,4 @@
-We need to implement `Kademlia DHT`(https://en.wikipedia.org/wiki/Kademlia) cluster to answer queries from BitTorrent clients.
+We need to implement the `Kademlia DHT`(https://en.wikipedia.org/wiki/Kademlia) cluster to answer queries from BitTorrent clients. It will hold the DHT records and expose a query API. Data will be saved on the metadata cluster. This cluster would be composed of all data nodes or all nodes where we keep the metadata.
 
 # Specs
 
