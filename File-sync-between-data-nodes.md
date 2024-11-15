@@ -18,26 +18,9 @@ Check if this is for DHT, it's interesting as it's UDP tracker https://lib.rs/cr
 https://www.youtube.com/watch?v=r0srf3kfZbs
 https://www.youtube.com/watch?v=jf_ddGnum_4
 
-# libp2p
-
-Instead if implementing our transport layer with QUIC for a BitTorrent client we can use the above as it comes with QUIC, support for DHT and download from multiple sources
-
-https://github.com/libp2p/rust-libp2p
-
-Take advantage of `zero-copy` with `sendfile()`.
+# Take advantage of `zero-copy` with `sendfile()`.
 
 - https://en.m.wikipedia.org/wiki/Express_Data_Path
 - https://docs.rs/rxdp/latest/rxdp/
 - https://github.com/quinn-rs/quinn/issues/1452
 - https://github.com/quinn-rs/quinn/issues/915
-
-# [iroh](https://www.iroh.computer/)
-
-This is the crate for composing protocols. It will change a bit, but not much, until 1.0. It is a very thin layer above iroh-net for when you want composable protocols.  
-https://docs.rs/iroh-router/0.28.0/iroh_router/
-
-https://docs.rs/iroh-router/0.28.0/iroh_router/trait.ProtocolHandler.html is the trait you need to impl for a custom protocol.
-
-[blobs](https://www.iroh.computer/docs/components/blobs)
-
-# [tailscale](https://tailscale.com/blog/new-internet)
