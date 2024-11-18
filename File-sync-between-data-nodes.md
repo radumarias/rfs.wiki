@@ -5,13 +5,15 @@ In order for coordinator to catch cases when a data node goes does down we keep 
 
 To optimize transfer we can implement the transport layer on `BitTorrent` client using `uTP` and [zero-copy](https://github.com/google/zerocopy) https://chatgpt.com/share/42962c3a-992f-49d6-a774-478be7faff4a . This helps transferring the data from the disk directly to the network layer without involving the OS's buffer and minimizing CPU usage.
 
+https://lib.rs/crates/async-utp
+
 # Take advantage of `QUIC` and `zero-copy` with `sendfile()`.
+
 - https://yusufonlinux.blogspot.com/2010/11/data-link-access-and-zero-copy.html?m=1
 - https://lwn.net/Articles/655299/
 - https://lib.rs/crates/rqbit
-- https://crates.io/crates/quinn
 
-Check if this is for DHT, it's interesting as it's UDP tracker https://lib.rs/crates/aquatic_udp_protocol
+Check if this is for DHT. It's interesting as it's UDP tracker https://lib.rs/crates/aquatic_udp_protocol
 
 # Implementing a BitTorrent in Rust
 
