@@ -1,4 +1,4 @@
-We need to implement the `Kademlia DHT`(https://en.wikipedia.org/wiki/Kademlia) cluster to answer queries from BitTorrent clients. It will hold the DHT records and expose a query API. Data will be saved on the metadata cluster. This cluster would be composed of all data nodes or all nodes where we keep the metadata.
+We need to implement the `Kademlia DHT`(https://en.wikipedia.org/wiki/Kademlia) cluster to answer queries from BitTorrent clients. This cluster will hold the DHT records and expose a query API. Data will be saved on the metadata cluster, which would be composed of all data nodes or all nodes where we keep the metadata.
 
 # Specs
 
@@ -10,9 +10,8 @@ We need to implement the `Kademlia DHT`(https://en.wikipedia.org/wiki/Kademlia) 
 # Crates
 
 - https://crates.io/crates/libp2p-kad (recommended)
-- https://github.com/libp2p/rust-libp2p/tree/master/protocols/kad
-- https://github.com/libp2p/rust-libp2p/tree/master/examples/ipfs-kad
-
+    - https://github.com/libp2p/rust-libp2p/tree/master/protocols/kad
+    - https://github.com/libp2p/rust-libp2p/tree/master/examples/ipfs-kad
 - https://crates.io/crates/kademlia-dht
 - https://crates.io/crates/dht
 
