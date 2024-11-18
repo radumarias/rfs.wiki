@@ -10,6 +10,9 @@ We need to implement the `Kademlia DHT`(https://en.wikipedia.org/wiki/Kademlia) 
 # Crates
 
 - https://crates.io/crates/libp2p-kad (recommended)
+- https://github.com/libp2p/rust-libp2p/tree/master/protocols/kad
+- https://github.com/libp2p/rust-libp2p/tree/master/examples/ipfs-kad
+
 - https://crates.io/crates/kademlia-dht
 - https://crates.io/crates/dht
 
