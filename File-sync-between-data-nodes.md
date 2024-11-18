@@ -15,6 +15,12 @@ https://lib.rs/crates/async-utp
 
 Check if this is for DHT. It's interesting as it's UDP tracker https://lib.rs/crates/aquatic_udp_protocol
 
+# Security
+
+- https://en.wikipedia.org/wiki/BitTorrent_protocol_encryption
+- https://forum.utorrent.com/topic/58845-utp-encryption/
+- https://chatgpt.com/c/673b88e1-e124-8003-bf65-63e29e0a8ea9
+
 # Implementing a BitTorrent in Rust
 
 https://www.youtube.com/watch?v=r0srf3kfZbs
