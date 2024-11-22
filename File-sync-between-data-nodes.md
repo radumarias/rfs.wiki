@@ -15,11 +15,17 @@ https://lib.rs/crates/async-utp
 
 Check if this is for DHT. It's interesting as it's UDP tracker https://lib.rs/crates/aquatic_udp_protocol
 
-# Security
+# Encryption
 
 - https://en.wikipedia.org/wiki/BitTorrent_protocol_encryption
 - https://forum.utorrent.com/topic/58845-utp-encryption/
 - https://chatgpt.com/c/673b88e1-e124-8003-bf65-63e29e0a8ea9
+
+# Authentication
+
+We need some kind of auth with Keycloak, JWT or any token based solution. If there is nothing in the standard then implement on our custom version.
+
+- https://en.m.wikipedia.org/wiki/Pando_(application)
 
 # Implementing a BitTorrent in Rust
 
