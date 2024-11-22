@@ -16,3 +16,9 @@ We need to implement the `Kademlia DHT`(https://en.wikipedia.org/wiki/Kademlia) 
 - https://crates.io/crates/kademlia-dht
 
 It would help to cache the results to Redis. But this would mean to fork the crate.
+
+`libp2p-kad` doesn't fully respect the standard. Plan is to fork it and change it to standard based on a feature flag so we can PR back to them.  
+If that is too much work then look for another crate which implements the standard, if there are none, then create our own.
+
+Then we need a custom impl to have auth and encryption. We could use Iroh or Quinn for that to take advantage of QUIC's build in TLS.  
+Auth could be added with Keycloak.
