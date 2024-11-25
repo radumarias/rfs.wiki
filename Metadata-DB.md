@@ -15,6 +15,7 @@ We should create an abstraction layer and have implementations for:
 - https://github.com/pingcap/tidb
 - https://ditto.live/
 - https://www.scylladb.com/
+- https://cassandra.apache.org/_/index.html
 
 ## Masterless cluster
 
