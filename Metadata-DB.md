@@ -6,6 +6,7 @@ We should create an abstraction layer and have implementations for:
 - postgresql
 - MySQL
 - ScyllaDB
+- Cassandra,
 
 ## Distributed db
 
