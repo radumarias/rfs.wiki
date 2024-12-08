@@ -8,6 +8,6 @@ Additionally, we can use error-correcting codes like https://en.m.wikipedia.org/
 
 We can also use Merkle trees [https://en.wikipedia.org/wiki/Merkle_tree] to check file integrity.
 
-# Checker thread
+# Checker process
 
 We need some processes that periodically check the data if it gets corrupted. They do that by obtaining a consensus on the Merkle tree of the valid file and comparing it to replicas in all nodes. If a shard is corrupted, it will be replaced by triggering a sync with other nodes.
