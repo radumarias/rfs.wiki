@@ -1,4 +1,4 @@
-This is to have ability to access the previous versions of the files. Maybe we can use [Git-LFS](https://git-lfs.com) or something similar. The snapshots we should also replicate and use error correction codes for checking integrity in time and restoring.
+This is to allow access to previous versions of the files. Maybe we can use [Git-LFS](https://git-lfs.com) or something similar. We should also replicate the snapshots and use error correction codes to check integrity over time and restore them.
 
 We could also use something like [Btrfs](https://wiki.gentoo.org/wiki/Btrfs) or implement similar logic as it has these nice features
 - Because of Btrfs’s CoW design, creating a snapshot (a read-only view of a subvolume at a given point in time) is virtually instantaneous and initially consumes almost no additional space. Only when data changes do the old blocks remain associated with the snapshot, and the new data blocks are written fresh, making snapshots space-efficient and allowing for quick rollbacks or backups.
