@@ -2,7 +2,7 @@ It's possible that the disk will eventually become corrupted, causing some data 
 
 # Error-correcting codes
 
-Additionally, we can use error-correcting codes like https://en.m.wikipedia.org/wiki/Reed%E2%80%93Solomon_error_correction, which will help recover the data in some cases.
+Additionally, we can use error-correcting codes like [Reed–Solomon error correction](https://en.m.wikipedia.org/wiki/Reed%E2%80%93Solomon_error_correction), which will help recover the data in some cases.
 
 # Merkle tree
 
